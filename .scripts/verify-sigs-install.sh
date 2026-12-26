@@ -11,5 +11,11 @@ if [ ! -z "$DIFF" ]; then
   diff -u available-sigs.txt installed-sigs.txt
   exit 1
 else
+  if [ -f sigdb.sdb.txt ] && ! diff -u sigdb.sdb.txt installdir/sigdb.sdb.txt; then
+    echo "------------------------------------------------------------"
+    echo " sigdb.sdb.txt was not installed or differs."
+    echo "------------------------------------------------------------"
+    exit 1
+  fi
   exit 0
 fi

@@ -20,3 +20,5 @@ summary({
 foreach subdir : signatures_dirs
   install_subdir(subdir, install_dir: sigdb_path)
 endforeach
+
+install_data('sigdb.sdb.txt', install_dir: sigdb_path)
