@@ -329,7 +329,7 @@ toolchain=clang,gnu,mingw
 toolchain=clang,gnu,mingw
 
 /pe/arm/64/msvc-conan-cryptopp.sig
-lang=c++,rust
+lang=c++,rust,msvc
 toolchain=msvc
 
 /pe/arm/64/msvc-conan-curl.sig
@@ -547,7 +547,7 @@ toolchain=gnu,mingw
 toolchain=gnu,mingw
 
 /pe/x86/64/msvc-conan-cryptopp.sig
-lang=c++,rust
+lang=c++,rust,msvc
 toolchain=msvc
 
 /pe/x86/64/msvc-conan-curl.sig
